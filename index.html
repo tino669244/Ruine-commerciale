@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RuineTime Off - Chronomètre de Vie</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>💀 RuineTime Off 💀</h1>
+      <p>Entrez votre date de naissance et découvrez votre date de mort prédite.</p>
+    </header>
+
+    <div class="input-section">
+      <label for="birthdate">📅 Date de naissance :</label>
+      <input type="date" id="birthdate">
+      <button onclick="calculateDeathDate()">Voir ma date de mort</button>
+    </div>
+
+    <div class="result" id="result"></div>
+
+    <!-- Compteur principal -->
+    <div class="time-grid">
+      <div class="time-unit">
+        <div class="time-value" id="days">0</div>
+        <div class="time-label">Jours</div>
+      </div>
+      <div class="time-unit">
+        <div class="time-value" id="hours">0</div>
+        <div class="time-label">Heures</div>
+      </div>
+      <div class="time-unit">
+        <div class="time-value" id="minutes">0</div>
+        <div class="time-label">Minutes</div>
+      </div>
+      <div class="time-unit">
+        <div class="time-value" id="seconds">0</div>
+        <div class="time-label">Secondes</div>
+      </div>
+      <div class="time-unit">
+        <div class="time-value fast-tick" id="tierces">0</div>
+        <div class="time-label">Tierces</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
